@@ -53,9 +53,11 @@ titleAnim();
 
 
 var clickAnim = () => {
-	jQuery([document.documentElement, document.body]).animate({
-        scrollTop: 
-    }, 500);
+	const h = document.documentElement, 
+		  b = document.body;
+	jQuery([h, b]).animate({
+        scrollTop: h.clientHeight
+    }, 1000);
 }
 
 jQuery("#arrow").on("click", clickAnim);
