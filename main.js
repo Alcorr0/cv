@@ -1,8 +1,8 @@
 const title_texts = [
 	"Oleksandr Kazanskyi",
-	"Sammendrag",
 	"Utdanning",
 	"Erfaring",
+	"Sammendrag",
 	"Språk"
 ];
 const chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz";
@@ -49,6 +49,16 @@ var startAnim = () => {
 };
 titleIter();
 titleAnim();
+
+
+
+var clickAnim = () => {
+	jQuery([document.documentElement, document.body]).animate({
+        scrollTop: 
+    }, 500);
+}
+
+jQuery("#arrow").on("click", clickAnim);
 
 //pages animation
 function smoothstep(a,b,c) {
