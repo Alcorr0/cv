@@ -1,5 +1,5 @@
 const title_texts = [
-	"Olexandr Kazanskyi",
+	"Oleksandr Kazanskyi",
 	"Sammendrag",
 	"Utdanning",
 	"Erfaring",
